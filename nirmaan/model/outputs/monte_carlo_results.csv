@@ -1,0 +1,49 @@
+archetype,design,survive_12m,survive_24m,median_first_gap_month
+A steady high (Rs 20k),1 base: r1% C200/mo B*3P,1.0,1.0,
+A steady high (Rs 20k),2 flat r=2%,1.0,1.0,
+A steady high (Rs 20k),3 calibrated-up r + qtr cap window,1.0,1.0,
+A steady high (Rs 20k),4 seed reserve 2P at enrolment,1.0,1.0,
+A steady high (Rs 20k),5 target B*=6P,1.0,1.0,
+A steady high (Rs 20k),6 price proxy Rs 436/12 = 36.33/mo,1.0,1.0,
+A steady high (Rs 20k),7 combined: 3 + 4,1.0,1.0,
+A steady high (Rs 20k),8 combined + target B*=6P,1.0,1.0,
+B steady mid (Rs 15k),1 base: r1% C200/mo B*3P,0.938,0.938,2
+B steady mid (Rs 15k),2 flat r=2%,1.0,1.0,
+B steady mid (Rs 15k),3 calibrated-up r + qtr cap window,0.938,0.938,2
+B steady mid (Rs 15k),4 seed reserve 2P at enrolment,1.0,1.0,
+B steady mid (Rs 15k),5 target B*=6P,0.938,0.938,2
+B steady mid (Rs 15k),6 price proxy Rs 436/12 = 36.33/mo,1.0,1.0,
+B steady mid (Rs 15k),7 combined: 3 + 4,1.0,1.0,
+B steady mid (Rs 15k),8 combined + target B*=6P,1.0,1.0,
+C steady low (Rs 8k),1 base: r1% C200/mo B*3P,0.0,0.0,2
+C steady low (Rs 8k),2 flat r=2%,0.9617,0.9617,2
+C steady low (Rs 8k),3 calibrated-up r + qtr cap window,0.644,0.6417,2
+C steady low (Rs 8k),4 seed reserve 2P at enrolment,0.3437,0.0,12
+C steady low (Rs 8k),5 target B*=6P,0.0,0.0,2
+C steady low (Rs 8k),6 price proxy Rs 436/12 = 36.33/mo,0.9953,0.9953,2
+C steady low (Rs 8k),7 combined: 3 + 4,1.0,1.0,
+C steady low (Rs 8k),8 combined + target B*=6P,1.0,1.0,
+D intermittent (2-state),1 base: r1% C200/mo B*3P,0.399,0.218,4
+D intermittent (2-state),2 flat r=2%,0.5167,0.307,7
+D intermittent (2-state),3 calibrated-up r + qtr cap window,0.4017,0.22,4
+D intermittent (2-state),4 seed reserve 2P at enrolment,0.5943,0.3253,11
+D intermittent (2-state),5 target B*=6P,0.45,0.3723,3
+D intermittent (2-state),6 price proxy Rs 436/12 = 36.33/mo,0.544,0.328,8
+D intermittent (2-state),7 combined: 3 + 4,0.5953,0.3257,11
+D intermittent (2-state),8 combined + target B*=6P,0.759,0.631,8
+E seasonal (Rs 20k/qtr),1 base: r1% C200/mo B*3P,0.0,0.0,2
+E seasonal (Rs 20k/qtr),2 flat r=2%,0.0,0.0,2
+E seasonal (Rs 20k/qtr),3 calibrated-up r + qtr cap window,0.1693,0.0677,2
+E seasonal (Rs 20k/qtr),4 seed reserve 2P at enrolment,0.0,0.0,6
+E seasonal (Rs 20k/qtr),5 target B*=6P,0.0,0.0,2
+E seasonal (Rs 20k/qtr),6 price proxy Rs 436/12 = 36.33/mo,0.3223,0.3213,2
+E seasonal (Rs 20k/qtr),7 combined: 3 + 4,0.616,0.269,12
+E seasonal (Rs 20k/qtr),8 combined + target B*=6P,0.9183,0.915,6
+"F multi-platform, 50% integrated + 2-mo gap/yr",1 base: r1% C200/mo B*3P,0.0,0.0,2
+"F multi-platform, 50% integrated + 2-mo gap/yr",2 flat r=2%,0.499,0.354,5
+"F multi-platform, 50% integrated + 2-mo gap/yr",3 calibrated-up r + qtr cap window,0.3803,0.2067,6
+"F multi-platform, 50% integrated + 2-mo gap/yr",4 seed reserve 2P at enrolment,0.0003,0.0,7
+"F multi-platform, 50% integrated + 2-mo gap/yr",5 target B*=6P,0.0,0.0,2
+"F multi-platform, 50% integrated + 2-mo gap/yr",6 price proxy Rs 436/12 = 36.33/mo,0.7513,0.707,3
+"F multi-platform, 50% integrated + 2-mo gap/yr",7 combined: 3 + 4,0.8553,0.5903,15
+"F multi-platform, 50% integrated + 2-mo gap/yr",8 combined + target B*=6P,0.9753,0.973,4

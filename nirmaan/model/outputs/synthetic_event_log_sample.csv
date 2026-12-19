@@ -1,0 +1,10 @@
+test_case,partner_id,worker_token,settled_payout_id,month,settled_amount_inr,action,decision,allocated_inr,confirmed_reserve_inr,pending_inr
+"normal payout, rate binding",PARTNER_X,w_0001,pay-1001,1,6000,alloc+settle,RATE_BINDING,60.00,60.00,0.00
+duplicate delivery of same payout id,PARTNER_X,w_0001,pay-1001,1,6000,alloc,DUPLICATE_IGNORED,0.00,60.00,0.00
+"second payout, cap binds",PARTNER_X,w_0001,pay-1002,1,20000,alloc+settle,CAP_BINDING,140.00,200.00,0.00
+cap exhausted,PARTNER_X,w_0001,pay-1003,1,9000,alloc+settle,CAP_REACHED,0.00,200.00,0.00
+"next month, bank transfer fails",PARTNER_X,w_0001,pay-1004,2,15000,alloc+fail,TARGET_BINDING,100.00,200.00,0.00
+"retry after failure (new id), headroom released",PARTNER_X,w_0001,pay-1005,2,15000,alloc+settle,TARGET_BINDING,100.00,300.00,0.00
+worker paused deductions,PARTNER_X,w_0001,pay-1006,3,18000,paused,PAUSED,0.00,300.00,0.00
+platform reverses a still-pending payout,PARTNER_X,w_0001,pay-1007,4,12000,alloc+reverse,TARGET_MET,0.00,300.00,0.00
+no payout month (zero-income),PARTNER_X,w_0001,pay-1008,5,0,alloc+settle,RATE_ZERO,0.00,300.00,0.00
