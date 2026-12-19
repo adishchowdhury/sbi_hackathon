@@ -1,11 +1,12 @@
 # Nirmaan 2.0 — Readiness Audit, Modeling Packet and Work Plan
 
 **Stage:** solution development → pre-submission (Round 1). **Date:** 19 Dec 2026. **Inputs:** 01 Problem Discovery Guide, 03 Nirmaan Blueprint, 04 Nirmaan Master Continuation Prompt, plus public checks run today.
+**Update (19 Dec, later):** you chose the **continuity rail** positioning, so DL-1 is approved. I then read the official primaries for E1, E3 and E5 (PIB releases and factsheet, Karnataka Act 72 of 2025). They corrected two of my earlier statements: the ₹2 L Karnataka benefit is not in the Act, and the "12.6 cr active PMJJBY" figure is not in any official release I could read. Both are fixed below. This update is local and uncommitted.
 **Status of everything below:** analysis and hypotheses. Nothing here is a measured result, an approved product, or legal advice.
 
 > **Privacy note:** the GitHub repo `sbi_hackathon` is **public**. This folder is untracked and nothing has been committed or pushed. Do not `git add` it unless you are happy for the concept to be public.
 
-Evidence tags used throughout: **[Src-2°]** reported by a secondary source (news / explainer, found by web search today, primary document not yet read by me) · **[BP]** taken from your blueprint, not re-verified · **[Hyp]** hypothesis · **[Synth]** output of my synthetic model, an assumption-driven diagnostic and not evidence about real workers · **[Open]** unresolved.
+Evidence tags used throughout: **[Primary]** read by me in the official document on 19 Dec 2026 (downloaded through the session proxy) · **[Src-2°]** reported by a secondary source (news / explainer, found by web search today, primary document not yet read by me) · **[BP]** taken from your blueprint, not re-verified · **[Hyp]** hypothesis · **[Synth]** output of my synthetic model, an assumption-driven diagnostic and not evidence about real workers · **[Open]** unresolved.
 
 ---
 
@@ -36,7 +37,7 @@ These are my subjective 1–5 priors, not measurements and not the judges' crite
 2. **CollateralLine's feasible remainder (Track A) overlaps what SBI Life already runs.** Your own source list shows SmartCare withdrawals and quotations and a Surrender Prevention Tool reaching 91% of surrenderable policies **[BP]**. The first judge question writes itself: "isn't this partial withdrawal plus a retention note?"
 3. **Theme fit.** The challenge is relevance to future consumers whose careers and obligations are changing. Flexible-work earners fit that directly. Post-lock-in ULIP holders are existing mid-career customers. My search did not find the words "Gen Z" in any launch coverage (press says "consumers of tomorrow"), so confirm the portal's exact wording **[Open]**.
 4. **Nirmaan has a statutory-prohibition-free path**: premium funding and continuity on approved products over existing bank rails. Its risks are commercial and behavioural, which research can test.
-5. **There is now adjacent evidence of a continuity failure.** PMJJBY shows about 26.9 crore cumulative enrolments against about 12.6 crore active (Feb 2026), and low balance at the annual auto-debit is the lapse mechanism most sources cite **[Src-2°]**. This is not a lapse rate: the gap also contains deaths, age-outs past 55, duplicates and deliberate exits. It is not gig-specific either. It is still the only hard signal I found that a payment-timing failure exists at scale.
+5. **The official record already treats low balance at the auto-debit as the way PMJJBY cover is interrupted.** A PIB release (Ministry of Finance, 30 May 2026) tells holders to "maintain sufficient balance in their bank accounts to facilitate the automatic debit of premiums and avoid any interruption in coverage" **[Primary]**. The scheme is a one-year cover (1 Jun to 31 May), ₹436 paid in one auto-debited instalment, ages 18 to 50 to join; cumulative enrolments exceed 27.43 crore and ₹21,512.50 crore has been paid on 10,75,625 claims (29 Apr 2026, PIB) **[Primary]**. **What the primary sources do not give is an active or lapsed count.** My earlier "about 12.6 crore active" figure comes from a secondary summary only **[Src-2°]**. Do not put an active-versus-cumulative ratio on a slide until you have the Lok Sabha or Department of Financial Services figure. Even then it mixes deaths, age-outs past 55, duplicates and deliberate exits, and it is not gig-specific.
 
 ### 0.3 What I kept from CollateralLine
 Its discipline is worth copying: a 90-day primary outcome, an explicit "no loophole" stance, a bank/insurer P&L split. Its ULIP retention idea stays parked. As you asked, it belongs in its own chat, so I have not blended it into this workspace.
@@ -50,15 +51,15 @@ Its discipline is worth copying: a 90-day primary outcome, an explicit "no looph
 
 ## 1. What changed since the blueprint (new evidence and decision log)
 
-All rows are **[Src-2°]** from web search on 19 Dec 2026. Primary links are given for you to read before any claim goes into a slide.
+Rows tagged **[Primary]** were read in the official document on 19 Dec 2026. Rows tagged **[Src-2°]** come from web search only; read the primary before any claim goes into a slide.
 
 | # | Finding | Why it matters for Nirmaan | Primary to verify |
 |---|---|---|---|
-| E1 | Social Security Code in force **21 Nov 2025**. Social Security (Central) Rules 2026 reported notified **8 May 2026** (one analysis). Aggregator contribution of **1–2% of turnover, capped at 5% of payouts to workers**: early reports said live, but a Sep 2026 analysis says the rate and start date were **not yet notified**. Conflicting. | Variant C (sponsor-funded base) becomes a real, legally anchored option, but the money is not assumed. | PIB factsheet `pib.gov.in/FactsheetDetails.aspx?Id=150554`; Gazette / MoLE |
-| E2 | Draft central rules: benefits require **90 days/yr with an aggregator, 120 days across several aggregators**; days counted per platform. Draft, and reports differ on wording. | Public cover is **activity-contingent**. A worker-owned, activity-independent policy is differentiated. It also confirms that discontinuity on inactivity is a live policy design issue. | Draft Social Security (Central) Rules; Inc42 / Quint coverage |
-| E3 | **Karnataka Act 72 of 2025**: welfare fee **1–5% of each payout**; Welfare Board constituted; a central payment and fee verification system records all platform payouts. Benefit amounts differ between the 2024 draft (₹2 L life + ₹2 L accident) and the Act, and I could not confirm the final text. | A statutory payout-event feed already exists in one state. It is a possible integration route, but **access is not assumed**. It is also a competitor: state-funded cover could make Nirmaan's base cover redundant there. | `indiacode.nic.in/handle/123456789/22201` |
+| E1 | **[Primary, PIB factsheet 9 Dec 2025]** "Under the SS Code, aggregators are now required to contribute 1-2% of their annual turnover (capped at 5% of payments made or payable to gig/platform workers) to a Social Security Fund." Each worker gets "a unique Aadhaar-linked ID on e-Shram, making benefits portable across platforms." Benefits named: "accident insurance, health and maternity benefits, any other benefits". **Life cover is not named.** Whether the contribution rate is actually notified is **[Src-2°, conflicting]**: a Sep 2026 analysis says it is not. | Variant C (sponsor-funded base) has a legal anchor, but the money is not assumed. The statutory benefit list names accident, health and maternity, not life, which supports the mortality-gap hypothesis (R1). Portability of **public** benefits is already official policy, so portability alone is not Nirmaan's edge. | Gazette / MoLE notification of the rate; Social Security (Central) Rules 2026 |
+| E2 | Draft central rules: benefits require **90 days/yr with an aggregator, 120 days across several**; days counted per platform. **[Src-2°]**, draft, reports differ on wording. | Both can be true: public benefits are **portable across platforms** (E1, primary) yet **conditional on engagement days** (draft). If the thresholds survive, a worker-owned policy that does not depend on activity is still differentiated; if they are dropped, the differentiation shrinks to life cover and amount. | Draft Social Security (Central) Rules text |
+| E3 | **Karnataka Act 72 of 2025 [Primary, read in full text]:** s.20(1) a welfare fee "not less than one percent but not more than five percent of the payout to the platform based Gig worker in each transaction", charged **from the aggregator or platform**, rate to be notified by the State. s.20(5) the fee counts toward the Code's s.114(4) contribution. s.21 a state **Payment and Welfare Fee Verification System (PWFVS)**: every payment to workers is mapped and sent to it per transaction. s.7: each worker gets a **Unique ID across all platforms** and access to schemes "based on contributions made … and also the minimum number of transactions or Gig work undertaken … in a quarter as may be notified". **The Act contains no benefit amounts and no life-cover provision**; benefits are left to schemes. My earlier "₹2 L life cover" came from the 2024 draft and a news summary and is withdrawn. | A statutory per-transaction payout record and a cross-platform worker ID now exist in law in one state. They are a possible event source, but **access is not assumed** and the rules and operationalisation are pending (s.21 proviso allows exemptions until PWFVS is live). Also a competitor: schemes may add life cover. | Karnataka rules and Board notifications; PWFVS go-live |
 | E4 | Centre drafting a **life + accident cover scheme** for gig workers (Business Standard, Mar 2026). No funding or launch details found. | Biggest strategic threat and biggest tailwind. Nirmaan should be framed as the **continuity and funding rail**, not as the only source of cover. | Ministry of Labour releases |
-| E5 | **PMJJBY** ₹436 / ₹2 L, renewal to age 55, ~30-day lien after renewal or re-entry, reinstatement needs underwriting; 26.88 cr cumulative vs 12.64 cr active (Feb 2026); Gujarat reports 34 lakh policies discontinued in 5 years. | Price benchmark: ₹436/yr = **₹36.33/month, which is 2.75× cheaper than the blueprint's illustrative ₹100/month**. Also the best available evidence of a payment-timing lapse mechanism. | PIB PRID 2267143, 2259251; jansuraksha.gov.in FAQ |
+| E5 | **PMJJBY [Primary, PIB 29 Apr and 30 May 2026]:** ₹436 per year, one-year cover 1 Jun to 31 May, auto-debit in one instalment, ages 18 to 50, administered through LIC and other life insurers via banks; claims ₹21,512.50 cr on 10,75,625 claims (an average of exactly ₹2 lakh). Pro-rata premiums ₹342 / ₹228 / ₹114 for later months. **Not in the primaries:** active or lapsed counts, the debit date, reinstatement and lien terms (secondary sources say a 30-day lien and revival rules; the debit date conflicts between 25-31 May and 1 Jun). Gujarat: 34 lakh discontinued in 5 years **[Src-2°]**. | Price benchmark: ₹436 per year = **₹36.33 per month, 2.75× cheaper than the blueprint's illustrative ₹100**. The official advisory confirms the balance-at-debit mechanism. | PMJJBY FAQ (jansuraksha.gov.in failed on a TLS error, not bypassed) or any participating bank's scheme rules |
 | E6 | Platform-provided insurance is described as mostly **accident-centric**; one source says natural death is almost never covered; workers dispute claim experience (Inc42). Commercial pages, so weak. | Supports R1 (mortality gap), but only after you read actual Swiggy/Zomato/Uber certificates. | Company policy documents |
 | E7 | DPDP Rules notified Nov 2025, most obligations phased over ~18 months (your CollateralLine blueprint's reading) | Data design must be consent-first from day one. Confirm dates. | MeitY notification |
 
@@ -66,7 +67,7 @@ All rows are **[Src-2°]** from web search on 19 Dec 2026. Primary links are giv
 
 | ID | Old baseline | Change | Reason / evidence | Implication |
 |---|---|---|---|---|
-| DL-1 | Pitch as a new gig-worker product | Pitch as a **continuity and funding rail for approved covers**. SBI Life micro/term is the primary; PMJJBY is the benchmark and a second use case to test. | E4, E5. Avoids new-product approval and a head-on PMJJBY price comparison. Speaks the insurer's own KPI (persistency: 13M 87.9% / 25M 78.0% / 61M 58.1% **[BP]**). | Proposed, needs your approval (see §7) |
+| DL-1 | Pitch as a new gig-worker product | Pitch as a **continuity and funding rail for approved covers**. SBI Life micro/term is the primary; PMJJBY is the benchmark and a second use case to test. | E4, E5. Avoids new-product approval and a head-on PMJJBY price comparison. Speaks the insurer's own KPI (persistency: 13M 87.9% / 25M 78.0% / 61M 58.1% **[BP]**). | **Approved by you, 19 Dec 2026** |
 | DL-2 | r = 1% flat, cap ₹200/month, B* = 3P, no seed | **Calibrate-up rate, 3-month cap window, ₹2P seed at enrolment, volatility-aware target** | Tests T9–T11 and Monte Carlo (§5.5): the base design fails ₹8k, seasonal and partially-integrated workers outright | Parameters, not concept, change |
 | DL-3 | Platform match "optional" | Sponsor arm elevated to a **designed pilot arm**, funded from E1/E3 channels only if they materialise | E1, E3 | Never assume the money |
 | DL-4 | Reserve "keeps cover for three months" | Keep wording conditional. **Intermittent earners stay gapped in the model** even in the best design (63% funded at 24 months). | §5.5 | Pitch must not imply universal continuity |
@@ -83,7 +84,7 @@ All rows are **[Src-2°]** from web search on 19 Dec 2026. Primary links are giv
 | ~40% of gig workers earn < ₹15,000/month (Economic Survey 2025–26) | **[BP]** | Check definition (payout vs net, which sample) |
 | ~3 in 10 surveyed gig workers own term cover; 9 in 10 prioritise family goals (Axis Max/Kantar IPQ 7.0) | **[BP]** survey-specific | Not national, not causal |
 | Policybazaar 2025–26: term aware 61.2%, considered 21.9%, own 6.6% | **[BP]** from 01 guide | Cross-section, not a funnel |
-| PMJJBY ₹436 / ₹2 L; cumulative vs active enrolments | **[Src-2°]** | Read PIB / FAQ |
+| PMJJBY ₹436 / ₹2 L, 1 Jun to 31 May, auto-debit, ages 18-50; cumulative > 27.43 cr, ₹21,512.50 cr paid on 10,75,625 claims | **[Primary]** PIB 29 Apr 2026 and 30 May 2026 | Active and lapsed counts are **not** in the primaries |
 | SBI Life Group Micro Shield: one-year renewable group term, monthly to annual modes, microinsurance limit ≤ ₹2 L | **[BP]** | Read wording: eligibility, who is the policyholder, portability |
 | Pricing, mortality, CAC, claims cost, lapse rates | **None obtained** | All blueprint numbers are illustrative |
 | Platform integration, bank earmark product, SBI Life willingness | **None obtained** | Zero commitments exist |
@@ -118,7 +119,7 @@ All rows are **[Src-2°]** from web search on 19 Dec 2026. Primary links are giv
 | Link | Evidence now | Evidence required | Falsifier |
 |---|---|---|---|
 | L1 Flexible work → irregular settled income | Economic Survey / NITI context **[BP]** | Own payout histories (30–40 workers) | Most workers' monthly payouts are stable |
-| L2 Irregular income → balance < premium on due date | PMJJBY low-balance lapse mechanism **[Src-2°]**; **no gig-specific data** | % of months with balance < ₹100 / ₹436 on the 1st; past lapse causes | Lapses are rare or driven by other causes |
+| L2 Irregular income → balance < premium on due date | Official PIB advisory (30 May 2026) tells holders to keep balance for the auto-debit to avoid interruption **[Primary]**; secondary sources cite low balance as the main lapse cause **[Src-2°]**; **no lapse statistics and nothing gig-specific** | % of months with balance < ₹100 / ₹436 on the 1st; past lapse causes | Lapses are rare or driven by other causes |
 | L3 Inactivity / platform exit → cover loss | Public benefits are activity-contingent (E2) **[Src-2°]** | Actual certificates and exit terms | Workers' valid cover is unaffected by activity |
 | L4 Earmarked reserve → better continuity than ordinary autopay | **Only synthetic** (§5.5). It works only if the earmark is more reliable than the general balance. | Pilot arm comparison; commitment-device behaviour | Funded days equal in both arms |
 | L5 Continuity → dependants protected | Logic only | Need and adequacy assessment (gap = max(0, L − R)) | Cover amount too small to matter |
@@ -319,7 +320,7 @@ Orthogonal consent state: **ACTIVE / PAUSED / REVOKED**. PAUSED or REVOKED stops
 | When | Action | Output |
 |---|---|---|
 | **Sat 19** | Check portal: eligibility, format, "Gen Z" wording. **Register.** Agree kill criteria for RQ1–RQ3. | Registered; one-page decision note |
-| Sun 20 | Read the primaries behind E1–E5 and the SBI Life Group Micro Shield wording. Download one platform insurance certificate. | Verified-fact sheet replacing every [Src-2°] tag |
+| Sun 20 | **Partly done today.** Read: PIB releases 2259251, 2267143, 2127981, PIB gig factsheet, Karnataka Act. **Still to read:** PMJJBY FAQ / bank rules (reinstatement, debit date), Social Security (Central) Rules 2026, the 90/120-day draft rule, SBI Life Group Micro Shield wording, one platform insurance certificate. | Verified-fact sheet replacing the remaining [Src-2°] tags |
 | Mon 21–Wed 23 | Short worker interviews (phone, 10–15 min; 3 teammates × 5–10 each) plus 2 insurance or platform contacts. Ask open questions first; do not lead toward Nirmaan. Collect cover held, lapses and why, balance on the 1st, typical payout, spells, dependants. | 15–30 coded interviews; RQ1–RQ3 first read |
 | Wed 23 | Re-run the model with real payout shapes where you have them. Update DL-2 numbers. | Updated table |
 | Thu 24 | Build the 2 slides or 2-minute script from §6.3 and §6.4. Red-team Q&A (§6.5). | Draft submission |
@@ -332,7 +333,7 @@ Interviews are discovery, not representative proof. Say so on the slide.
 10-slide PPT plus 2-minute video. Add: evidence pack from the interviews, calibrated model results, dry-run prototype screens on synthetic data, one-page insurer / bank / platform stakeholder map, regulatory gate table, pilot design with a sample-size note.
 
 ### 6.3 Pitch spine (provisional)
-1. **Problem:** work is flexible but protection must be continuous. PMJJBY enrolled ~26.9 cr and has ~12.6 cr active **[verify first]**, and the usual lapse cause is a low balance on a fixed date.
+1. **Problem:** work is flexible but protection must be continuous. The official PMJJBY advisory itself warns that cover is interrupted unless the bank balance is sufficient at the annual auto-debit (PIB, 30 May 2026). **Do not quote an "active" count until it is sourced.**
 2. **Mechanism:** a worker-owned premium-continuity rail. A small, capped, opt-in share of settled earnings is earmarked for future premiums on an **insurer-approved** cover. The insurer, not the app, says whether cover is in force.
 3. **Honest limit:** it bridges short gaps; it does not fix poverty or long inactivity.
 4. **Proof plan:** control vs reserve arm, funded-days outcome, stop rules.
@@ -354,7 +355,9 @@ Interviews are discovery, not representative proof. Say so on the slide.
 12. Calling workers "Gen Z".
 13. "Solves irregular income": the model shows intermittent earners stay gapped.
 14. Inferring insurance status from delivery counts.
-15. "Aggregator 1–2% levy funds this": the rate is reportedly not yet notified.
+15. "Aggregator 1–2% levy funds this": the PIB factsheet says aggregators are "now required" to contribute, but a later analysis says the rate is not notified. Treat it as unconfirmed.
+16. "About 12.6 crore of 26.9 crore PMJJBY policies are active, so about half lapse." The active figure is secondary-only, and cumulative minus active is not a lapse rate.
+17. Any Karnataka benefit amount ("₹2 L life cover"). The Act has none.
 
 ### 6.5 Hard judge questions to prepare
 Why not PMJJBY or ordinary autopay? · Who holds the money? · What if the platform won't integrate? · What price, and who approved it? · Doesn't better persistency hurt term pricing? · What if the government launches free cover? · What happens at lapse and who tells the worker? · What did the workers you spoke to actually say?
@@ -380,7 +383,7 @@ Why not PMJJBY or ordinary autopay? · Who holds the money? · What if the platf
 5. Re-run the model with real shapes; lock parameters (Wed).
 6. Draft, red-team and submit (Thu–Sat).
 
-### The single most important decision
+### The single most important decision (**decided 19 Dec 2026: continuity rail, as recommended**)
 **Do you pitch Nirmaan as a continuity-and-funding rail on approved SBI Life covers, with PMJJBY as the benchmark (my recommendation, DL-1), or as a new gig-worker insurance product?**
 
 I recommend the rail, because it avoids an unwinnable price comparison with PMJJBY and a new-product approval gap, and it speaks SBI Life's own persistency metric. The cost is that the pitch is less "product-y" and more infrastructure.
@@ -397,7 +400,10 @@ I recommend the rail, because it avoids an unwinnable price comparison with PMJJ
 | `nirmaan/model/outputs/monte_carlo_results.csv` | Full stress results |
 | `nirmaan/model/outputs/synthetic_event_log_sample.csv` | Regression fixture |
 
-## 9. Sources (secondary, found 19 Dec 2026; verify primaries before use)
+## 9. Sources
+**Primary, read 19 Dec 2026:** PIB Ministry of Finance, PRID 2259251 (Jan Suraksha schemes at 11 years, data as on 29 Apr 2026); PIB PRID 2267143 (PMJJBY/PMSBY renewal appeal, 30 May 2026); PIB PRID 2127981 (10-year release, data as on 23 Apr 2025); PIB Factsheet Id=150554 (gig and platform workers under the labour codes, 9 Dec 2025); Karnataka Platform Based Gig Workers (Social Security and Welfare) Act, 2025 (Act 72 of 2025), PRS India copy. Not read: PMJJBY FAQ (jansuraksha.gov.in TLS error).
+
+**Secondary, found 19 Dec 2026 (verify primaries before use):**
 - IdeationX 3.0 launch coverage: mediainfoline.com (brand/sbi-life-launches-ideationx-3-0-the-national-innovation-challenge-for-b-school-students)
 - IRDAI Master Circular on Life Insurance Products, 12 Jun 2024, Ref IRDAI/ACTL/MSTCIR/MISC/89/6/2024; press: Business Standard, Business Today (12 Jun 2024); text copy: taxguru.in
 - PMJJBY: Drishti IAS (Reforming India's insurance sector, 26 Nov 2026); PIB PRID 2267143 and 2259251; deshgujarat.com (3 Feb 2026); jansuraksha.gov.in FAQ
@@ -405,3 +411,41 @@ I recommend the rail, because it avoids an unwinnable price comparison with PMJJ
 - Karnataka Platform-Based Gig Workers (Social Security and Welfare) Act 2025: indiacode.nic.in/handle/123456789/22201; PRS India; YourStory (Jan 2026)
 - Centre's draft life and accident scheme: Business Standard (13 Mar 2026); Business Today (29 May 2026)
 - Everything marked [BP]: your 01 guide, 03 blueprint and 04 prompt
+
+---
+
+## Appendix A. Interview guide for RQ1–RQ5 (discovery, not proof)
+
+**Format:** 10–15 min phone or in-person chat, in the worker's language. Target 30–40 purposive interviews (15 coded is the minimum for the Round-1 sprint) plus 5 professionals. Quota loosely across: delivery / ride-hailing / home-service; single vs multi-platform; currently active vs inactive or switched; income thirds; city tier.
+
+**Ground rules**
+- Say it is a student research project. Do **not** sell, pitch Nirmaan, or hint that insurance is expected. Ask open questions first; probe second.
+- Voluntary; no money or favours tied to answers; stop if the person is uncomfortable. Record notes only, audio only with explicit consent.
+- Never collect Aadhaar, PAN, account numbers, phone numbers or screenshots showing them. Use a pseudonymous ID (`w_001`) and keep the key separate.
+- Interviewers should not be working for, or paid by, a platform or insurer.
+
+| # | Ask (open first) | Probe if needed | Serves |
+|---|---|---|---|
+| 1 | Which apps do you work on, since when, in which city? Do you work on more than one at a time? | Full-time or part-time; vehicle owned or rented | Screen |
+| 2 | Tell me about your last three months of earnings. What was a good month and a bad month? | Range in ₹ (settled, before fuel/rent); days worked per week | RQ2, RQ4 |
+| 3 | In the last year, have you had weeks or months with little or no work? What happened? | Count of gaps; longest gap in months; reason (illness, festival, app change, deactivation) | RQ4 |
+| 4 | Have you switched apps? What happened to your income and any benefits in between? | Gap length; did any cover stop when you left? | RQ3, RQ4 |
+| 5 | Do you have any life insurance or similar cover today? Who gave it to you? | PMJJBY, LIC, private, platform, employer, none; amount; does it pay for natural death? | RQ3 |
+| 6 | What does the app's insurance cover, as far as you know? Have you seen the certificate or terms? Has anyone claimed? | Accident only? Hospital only? How long after a trip does cover last? | RQ3 |
+| 7 | Has any insurance or policy of yours ever stopped or lapsed? Tell me what happened. | **Let them explain first.** Then probe: balance, no work, changed app, forgot, did not see value, price, bank charge, did not understand. What happened afterwards? How long without cover? | **RQ1** |
+| 8 | On the 1st of a poor month, how much usually sits in your account? Has an automatic payment ever failed? | Never / sometimes / often below ₹100; below ₹436 | **RQ2** |
+| 9 | If you had to pay for insurance, would you rather pay monthly or once a year? What is the most you could keep up each month? | ₹ per month; share of income; what would make you stop paying | RQ2 |
+| 10 | Who depends on your income? Any loans, rent, school fees? If something happened to you, what would your family do? | Number of dependants; loan amount; savings | RQ3 (need) |
+| 11 | **Late, only now:** suppose a small part of each payout were set aside automatically only for an insurance payment. What do you think? | Who would you trust to hold that money (bank / app / platform / insurer)? What would make you take it back? Would you want the platform to know? | A4, A5 |
+| 12 | Is there anything else about insurance and irregular work we should have asked? | | Open |
+
+**Professionals (5: insurer, bank, platform, intermediary, actuary or product person)**
+- Group and micro lapse and persistency drivers; contractual grace and revival, and whether revival is realistic for low tickets.
+- Whether a bank can lawfully run a per-customer earmark and a payout-linked sweep (RQ5). Which mandates and holders are used today.
+- Who is the policyholder under group micro cover, and what happens on exit (portability).
+- How persistency affects term pricing (the lapse-supported pricing point, assumption A8).
+- Data-protection constraints on payout events (DPDP).
+
+**Coding sheet (one row per worker):** `id, city, platform_mix, months_in_gig, age_band, dependants, income_band, longest_gap_months, switched_apps, cover_held, covers_natural_death, ever_lapsed, lapse_cause_code, months_uncovered, balance_low_on_1st (never/some/often), max_monthly_pay, pay_pref (monthly/annual), earmark_reaction, trusted_holder, notes_quote`.
+
+**Pre-agreed readings (set before looking at data):** RQ1 fails if fewer than ~10% of past owners ever lapsed or most lapses are "lost interest / mis-sold". RQ2 fails if typical net income cannot carry even ₹36 per month. RQ3 fails if most targeted workers already hold valid natural-death cover of ₹2 L or more.
